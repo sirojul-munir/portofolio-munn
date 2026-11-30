@@ -61,12 +61,12 @@ const profile = {
 const stats = [
   { value: "17", label: "Anggota dipimpin" },
   { value: "13×", label: "Memimpin pendakian" },
-  { value: "4,6/5", label: "Nilai pendakian" },
+  { value: "Lady Lada", label: "Surveyor Lapangan · Agu–Nov 2026" },
   { value: "5,0/5", label: "Nilai kepemimpinan" },
 ];
 
 const statsNote =
-  "*Berdasarkan 10 responden Saran & Kesan Tektok Gunung Sangar, Oktober 2026.";
+  "*Saat ini Asisten Operasional di PT haiPET Indonesia (Oktober 2026–sekarang).";
 
 /* =========================================
    FOCUS
