@@ -49,7 +49,7 @@ const profile = {
 
   links: {
     whatsapp: "https://wa.me/6281459148443",
-    portfolio: "https://s.id/Munnn",
+    portfolio: "https://s.id/Munnnn",
     cv: "/cv-mohamad-sirojul-munir.pdf",
   },
 };
@@ -135,8 +135,8 @@ const experience = [
     time: "Okt 2026 – Sekarang",
     title: "Asisten Operasional",
     org: "PT haiPET Indonesia",
-    meta: "Remote • Surabaya • Grand Launching haiPET, Hotel Bumi Surabaya, 31 Okt 2026",
-    desc: "Tim Peluncuran Event — Desain, Koordinasi & Personal Asisten (PA): menyiapkan banner, undangan, rundown, kartu panduan MC, dan QR acara; mengoordinasikan daftar undangan 1.585 pet shop; mencatat pengadaan merchandise; menangani pencarian talent dan seleksi vendor; serta dipercaya menjadi PA yang mendampingi kebutuhan acara sampai beres.",
+    meta: "Surabaya • Grand Launching haiPET, Hotel Bumi Surabaya, 31 Okt 2026",
+    desc: "Tim Peluncuran Event — Desain, Koordinasi & Virtual Assistant (VA): menyiapkan banner, undangan, rundown, kartu panduan MC, dan QR acara; mengoordinasikan daftar undangan 1.585 pet shop; mencatat pengadaan merchandise; menangani pencarian talent dan seleksi vendor; serta dipercaya menjadi virtual assistant (VA) yang mendampingi kebutuhan acara sampai beres.",
   },
   {
     time: "Agustus – November 2026",
@@ -259,7 +259,7 @@ const contactItems = [
   },
   {
     label: "Portofolio",
-    value: "s.id/Munnn",
+    value: "s.id/Munnnn",
     href: profile.links.portfolio,
     icon: Globe,
   },
@@ -748,6 +748,12 @@ export default function App() {
               </span>{" "}
               saat pimpinan tidak ada.
             </h1>
+
+            <div className="mt-4 rounded-2xl border border-gold/40 bg-gold-cream/80 px-4 py-3 text-center shadow-sm dark:border-gold/30 dark:bg-gold/15">
+              <p className="text-base font-bold text-gold-dark dark:text-gold-bright md:text-lg">
+                3 years experience as a personal assistant during boarding school
+              </p>
+            </div>
 
             <div className="mt-4">
               <p className="text-sm font-semibold text-gold-dark dark:text-gold-bright">
